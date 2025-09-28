@@ -1,0 +1,128 @@
+/**
+Dark blue:      0D1B2A
+Blue:           1B263B
+Light blue:     415A77
+Very light b:   778DA9
+White/gray:     E0E1DD
+*/
+
+body {
+    margin: auto;
+    text-align: center;
+}
+
+.hero {
+    background-image: url("images/aarhuso.jpg");
+    background-size: cover;
+    background-position-y: 60%;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#aarhus {
+  background: #0D1B2A;
+  color: #E0E1DD;
+  border-radius: 10px;
+    display: flex;
+    flex-basis: 50px;
+    justify-content: center;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+  
+}
+
+#visit {
+  background: #415A77;
+  color: #E0E1DD;
+  border-radius: 10px;
+    display: flex;
+    flex-basis: 50px;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.activities {
+background-color: #E0E1DD ;
+padding-top: 20px;
+padding-bottom: 20px;
+padding-left: 40px;
+padding-right: 40px;
+align-items: center;
+
+}
+
+.activityimages {
+    padding-top: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+
+}
+
+.natur, .aros, .latiner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+#naturpic, #arospic, #latinerpic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    
+}
+
+.guide {
+background-color: white ;
+padding: 20px;
+display: flex;
+justify-content: center;
+flex-direction: reverse;
+background: 415A77; 
+padding-top: 50px;
+padding-bottom: 50px;
+
+}
+
+.guidecard {
+
+    background-color: #778DA9;
+    display: flex;
+    flex-direction: row;
+    flex-basis: 400px;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 10px 10px 10px rgba(13, 27, 42, 0.7);
+    border-radius: 5px;
+}
+
+#guidecardtext {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #E0E1DD;
+    flex: 1 1 0;  
+    padding-left: 10px;
+    padding-right: 10px;
+
+     
+    
+}
+
+.lord {
+    flex: 1 1 0;  
+ 
+}
+
+#brix {
+    width: 150px;
+}
